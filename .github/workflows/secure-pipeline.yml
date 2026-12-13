@@ -66,9 +66,9 @@ jobs:
           output-file: sbom.spdx.json
 
       - name: Generate SLSA provenance
-        uses: actions/attest@v4
+        uses: actions/attest-build-provenance@v2
         with:
-          subject-path: dist/*.whl
+          subject-path: 'dist/*.whl'
 
       - name: Upload build results
         uses: actions/upload-artifact@v4
