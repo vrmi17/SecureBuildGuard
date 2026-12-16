@@ -1,0 +1,26 @@
+{
+    "artifact": "securebuildguard-0.1.0-py3-none-any.whl",
+    "checks": {
+        "sha256": {
+            "status": "passed",
+            "message": "Хеш совпадает"
+        },
+        "sbom": {
+            "status": "passed",
+            "message": "SBOM валиден. Найдено пакетов: 34"
+        },
+        "trivy": {
+            "status": "passed",
+            "message": "Уязвимостей HIGH/CRITICAL не найдено"
+        },
+        "slsa": {
+            "status": "passed",
+            "message": "SLSA Provenance подтвержден"
+        },
+        "git": {
+            "status": "passed",
+            "message": "Связь с Git репозиторием установлена"
+        }
+    },
+    "overall_status": "trusted"
+}
