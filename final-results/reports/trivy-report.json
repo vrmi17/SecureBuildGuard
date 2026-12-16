@@ -1,0 +1,148 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.77.0"
+  },
+  "ReportID": "01a27e8c-ced5-75c9-a078-2ab70f694ada",
+  "CreatedAt": "2026-12-16T14:11:26.9333793+03:00",
+  "ArtifactID": "sha256:bc7c9527e58193be7ef7778e141720b307d3b3473d17b990386d546d560ad398",
+  "ArtifactName": ".",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/vrmi17/SecureBuildGuard.git",
+    "Branch": "main",
+    "Commit": "d6e9d0c4e44f078be240ae42aab5b387a1dce783",
+    "CommitMsg": "Merge pull request #4 from vrmi17/add-sbom-final\n\nAdd SPDX software bill of materials",
+    "Author": "vrmi17 \u003cp6018606@gmail.com\u003e",
+    "Committer": "GitHub \u003cnoreply@github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "requirements.txt",
+      "Class": "lang-pkgs",
+      "Type": "pip",
+      "Packages": [
+        {
+          "Name": "Pygments",
+          "Identifier": {
+            "PURL": "pkg:pypi/pygments@2.21.0",
+            "UID": "335ba07ffcd7b355"
+          },
+          "Version": "2.21.0",
+          "Locations": [
+            {
+              "StartLine": 6,
+              "EndLine": 6
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "build",
+          "Identifier": {
+            "PURL": "pkg:pypi/build@1.6.1",
+            "UID": "6a15046569a03da6"
+          },
+          "Version": "1.6.1",
+          "Locations": [
+            {
+              "StartLine": 1,
+              "EndLine": 1
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "colorama",
+          "Identifier": {
+            "PURL": "pkg:pypi/colorama@0.4.6",
+            "UID": "85f2aa2afc70353a"
+          },
+          "Version": "0.4.6",
+          "Locations": [
+            {
+              "StartLine": 2,
+              "EndLine": 2
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "iniconfig",
+          "Identifier": {
+            "PURL": "pkg:pypi/iniconfig@2.3.1",
+            "UID": "d5c9fd0e735edc2a"
+          },
+          "Version": "2.3.1",
+          "Locations": [
+            {
+              "StartLine": 3,
+              "EndLine": 3
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "packaging",
+          "Identifier": {
+            "PURL": "pkg:pypi/packaging@26.4",
+            "UID": "c60f006d84432a10"
+          },
+          "Version": "26.4",
+          "Locations": [
+            {
+              "StartLine": 4,
+              "EndLine": 4
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pluggy",
+          "Identifier": {
+            "PURL": "pkg:pypi/pluggy@1.7.0",
+            "UID": "b2d3bab3441473e4"
+          },
+          "Version": "1.7.0",
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 5
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pyproject_hooks",
+          "Identifier": {
+            "PURL": "pkg:pypi/pyproject-hooks@1.3.3",
+            "UID": "3bfc12b1bc27e86"
+          },
+          "Version": "1.3.3",
+          "Locations": [
+            {
+              "StartLine": 7,
+              "EndLine": 7
+            }
+          ],
+          "AnalyzedBy": "pip"
+        },
+        {
+          "Name": "pytest",
+          "Identifier": {
+            "PURL": "pkg:pypi/pytest@9.2.0",
+            "UID": "849569b898f9a784"
+          },
+          "Version": "9.2.0",
+          "Locations": [
+            {
+              "StartLine": 8,
+              "EndLine": 8
+            }
+          ],
+          "AnalyzedBy": "pip"
+        }
+      ]
+    }
+  ]
+}

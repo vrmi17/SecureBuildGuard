@@ -10,3 +10,8 @@ reports/*
 !reports/.gitkeep
 sample.txt
 manifest.json
+dist_new/
+downloaded/
+downloaded_fresh/
+integrity-test.txt
+src/trustguard/integrity-test.txt

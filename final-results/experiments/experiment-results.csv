@@ -1,0 +1,6 @@
+ID,Experiment,Expected,Actual,Result
+1,Normal build,TRUSTED,TRUSTED (all 5 checks passed),PASS
+2,Artifact modification,UNTRUSTED,UNTRUSTED (SHA-256 mismatch + SLSA 404),PASS
+3,Vulnerable dependency,DETECTED,Trivy found 10 CVE (7 HIGH 3 CRITICAL),PASS
+4,Invalid SBOM,UNTRUSTED,UNTRUSTED (missing or invalid JSON),PASS
+5,Missing attestation,UNTRUSTED,UNTRUSTED (HTTP 404),PASS
